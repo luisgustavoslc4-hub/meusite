@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Hyper Community — scripts, HUDs, mapas e recursos para MTA.">
+  <title>Hyper Community — Recursos para MTA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="snow"></canvas>
+
+  <header class="topbar">
+    <a class="brand" href="#inicio"><span>HYPER</span><b>COMMUNITY</b></a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menu">☰</button>
+    <nav id="nav">
+      <a class="active" href="#inicio">⌂ <span>Início</span></a>
+      <a href="#recursos" data-filter="Scripts">‹/› <span>Scripts</span></a>
+      <a href="#recursos" data-filter="HUDs">▣ <span>HUDs</span></a>
+      <a href="#recursos" data-filter="Mapas">♦ <span>Mapas</span></a>
+      <a href="#recursos" data-filter="Outros">▦ <span>Outros</span></a>
+      <a href="#sobre">● <span>Sobre</span></a>
+    </nav>
+    <div class="top-actions">
+      <button class="music-btn" id="musicBtn" title="Ativar música natalina">♫ <span>Música</span></button>
+      <a class="discord-btn" href="https://discord.gg/UnJd8pPaEn" target="_blank" rel="noreferrer">◉ <span>Entrar no Discord</span></a>
+      <audio id="music" loop src="music/natal.mp3"></audio>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <div class="hero-logo"><span>HYPER</span><strong>COMMUNITY</strong></div>
+        <div class="tagline"><i></i>SCRIPTS • HUDS • MAPAS • E MUITO MAIS!<i></i></div>
+        <p>Tudo que você precisa para deixar seu servidor ainda melhor.</p>
+        <form class="search" id="searchForm">
+          <span>⌕</span>
+          <input id="searchInput" placeholder="Pesquisar por scripts, HUDs, mapas..." autocomplete="off">
+          <button aria-label="Pesquisar">⌕</button>
+        </form>
+        <div class="category-grid">
+          <a class="category-card scripts" href="#recursos" data-filter="Scripts"><span class="category-icon">‹/›</span><b>Scripts</b><small>Os melhores scripts<br>para seu servidor.</small><em>➜</em></a>
+          <a class="category-card huds" href="#recursos" data-filter="HUDs"><span class="category-icon">▣</span><b>HUDs</b><small>HUDs modernos<br>e otimizados.</small><em>➜</em></a>
+          <a class="category-card maps" href="#recursos" data-filter="Mapas"><span class="category-icon">♦</span><b>Mapas</b><small>Mapas incríveis<br>para seu RP.</small><em>➜</em></a>
+          <a class="category-card others" href="#recursos" data-filter="Outros"><span class="category-icon">✣</span><b>Outros</b><small>Outros recursos<br>para seu servidor.</small><em>➜</em></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured section-wrap" id="recursos">
+      <div class="section-heading">
+        <div><h2>Destaques da Comunidade</h2><p>Confira nossos recursos mais populares!</p></div>
+        <a href="#biblioteca" class="outline-btn">Ver todos os recursos <b>→</b></a>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card f1"><span>★ Mais Popular</span><div><b>Scripts para MTA</b><small>Recursos para seu servidor</small></div></article>
+        <article class="feature-card f2"><div><b>Interface & HUDs</b><small>Deixe seu servidor único</small></div></article>
+        <article class="feature-card f3"><span>★ Mais Popular</span><div><b>Mapas e mapeamentos</b><small>Novos lugares para explorar</small></div></article>
+        <article class="feature-card f4"><div><b>Recursos exclusivos</b><small>Mais conteúdo para sua cidade</small></div></article>
+      </div>
+    </section>
+
+    <section class="library section-wrap" id="biblioteca">
+      <div class="section-heading">
+        <div><h2>Biblioteca de Recursos</h2><p>Encontre e baixe conteúdos para seu servidor.</p></div>
+        <div class="filters" id="filters">
+          <button class="selected" data-filter="Todos">Todos</button>
+          <button data-filter="Scripts">Scripts</button>
+          <button data-filter="HUDs">HUDs</button>
+          <button data-filter="Mapas">Mapas</button>
+          <button data-filter="Outros">Outros</button>
+        </div>
+      </div>
+      <div id="resourceGrid" class="resource-grid"></div>
+    </section>
+
+    <section class="about section-wrap" id="sobre">
+      <div>
+        <span class="eyebrow">SOBRE NÓS</span>
+        <h2>Mais que uma comunidade.<br><strong>Um universo de recursos.</strong></h2>
+        <p>A Hyper Community reúne recursos para criadores e desenvolvedores de servidores MTA. Explore, compartilhe e evolua seu projeto com a comunidade.</p>
+        <a class="primary-btn" href="https://discord.gg/UnJd8pPaEn" target="_blank" rel="noreferrer">Fazer parte da comunidade ↗</a>
+      </div>
+      <div class="about-mark">H<span>C</span></div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#inicio"><span>HYPER</span><b>COMMUNITY</b></a>
+    <p>© 2026 Hyper Community. Feito para a comunidade MTA.</p>
+    <a href="#inicio">Voltar ao topo ↑</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
